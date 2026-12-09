@@ -19,4 +19,6 @@ SHA-256 для `JARVIS-Beta-Setup-1.0.42.exe`: `be9871b8db71b77b2f029afb70221600
 Telegram: [@akula_s_zubom](https://t.me/akula_s_zubom)
 Discord: keksik_keksovich
 
+Поддержка и вопросы: [@akula_s_zubom](https://t.me/akula_s_zubom)
+
 Исходный код в этом репозитории не публикуется. Здесь только установщики.
