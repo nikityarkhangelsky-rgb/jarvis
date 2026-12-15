@@ -8,7 +8,7 @@
 
 Установщик последней версии лежит в разделе [Releases](../../releases/latest): файл `JARVIS-Beta-Setup-<версия>.exe`.
 
-SHA-256 для `JARVIS-Beta-Setup-1.0.45.exe`: `a0fdab841edfa85ba2f6479645a879a9cdfece9a40a429581b2fab6c97a8a4c9` (проверка в PowerShell: `Get-FileHash .\JARVIS-Beta-Setup-1.0.45.exe`).
+SHA-256 для `JARVIS-Beta-Setup-1.0.46.exe`: `0cfc946458825a278bb6643e02795a31519b4c803e4c0d892ae4f8e611ead784` (проверка в PowerShell: `Get-FileHash .\JARVIS-Beta-Setup-1.0.46.exe`).
 
 - Windows 10 или 11, 64 бита.
 - Права администратора не нужны.
