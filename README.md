@@ -6,9 +6,9 @@
 
 ## Скачать
 
-Установщик последней версии лежит в разделе [Releases](../../releases/latest): файл `JARVIS-Beta-Setup-<версия>.exe`.
+Установщик последней версии лежит в разделе [Releases](../../releases/latest): файл `JARVIS-Beta-Setup-<версия>.exe` (с версии 2.0 JARVIS написан на Rust: `JARVIS-Beta-Setup-2.0.158.rs.exe`).
 
-SHA-256 для `JARVIS-Beta-Setup-1.0.46.exe`: `0cfc946458825a278bb6643e02795a31519b4c803e4c0d892ae4f8e611ead784` (проверка в PowerShell: `Get-FileHash .\JARVIS-Beta-Setup-1.0.46.exe`).
+SHA-256 для `JARVIS-Beta-Setup-2.0.158.rs.exe`: `565282bea48787a9d6f9a36fb1f460e29825c99e74784c76faad87eaab1e1cfa` (проверка в PowerShell: `Get-FileHash .\JARVIS-Beta-Setup-2.0.158.rs.exe`).
 
 - Windows 10 или 11, 64 бита.
 - Права администратора не нужны.
